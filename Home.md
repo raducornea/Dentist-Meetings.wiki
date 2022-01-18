@@ -11,6 +11,10 @@ Because more people want to make the most of their time, an application that man
 On the front-end side, I used Java FX and SceneBuilder frameworks and used Java language mainly.
 On the back-end side, I decided to use Oracle SQL Developer. Inside the application, I had established the connection to the database (in Databases class).
 
+## Diagrams
+![](https://imgur.com/bnghVgI)
+![](https://imgur.com/Z8ouiIw)
+
 ## Requirements
 
 - Dentists - obviously we need dentists to work in dental offices;
